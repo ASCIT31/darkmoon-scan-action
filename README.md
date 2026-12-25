@@ -35,7 +35,7 @@ Run [Darkmoon](https://github.com/ASCIT31/Dark-Moon), the open source (AGPL-3.0)
 
 </div>
 
-Darkmoon runs 50 specialist security agents over MCP orchestration, driving 50+ offensive tools across web, API, Active Directory, Kubernetes, cloud, CMS and network targets. Every finding ships with reproducible proof of exploitation. It is fully self hosted, and its Privacy Gateway tokenizes sensitive target values before any cloud model sees them, so real IPs, hostnames and credentials stay on your machine.
+Darkmoon runs 50 specialist security agents over MCP orchestration, driving 140+ offensive tools across web, API, Active Directory, Kubernetes, cloud, CMS and network targets. Each finding is reported with the command and raw output behind it, and marked exploited or confirmed when the run recorded it. It is fully self hosted, and its Privacy Gateway replaces detected IPs, hostnames and credentials with tokens before a cloud model sees them (with a local model, target data stays on your machine).
 
 ## No license required
 
